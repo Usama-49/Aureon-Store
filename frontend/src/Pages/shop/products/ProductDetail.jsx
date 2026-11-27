@@ -20,7 +20,7 @@ export default function ProductDetail() {
   const [product, setProduct] = useState(cachedProduct || null);
   const [loading, setLoading] = useState(!cachedProduct);
 
-  // changed: Always fetch fresh /items/:id detail so gallery images are present even if cached from list
+  // Always fetch fresh /items/:id detail so gallery images are present even if cached from list
   useEffect(() => {
     let isMounted = true;
 
