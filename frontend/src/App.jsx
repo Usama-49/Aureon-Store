@@ -121,7 +121,6 @@ export default function App() {
 
             {/* Public Store & Auth Routes */}
             <Route path="/home" element={<ProductList />} />
-            <Route path="/test" element={<Loading />} />
             <Route path="/product/:id" element={<ProductDetail />} />
             <Route path="/login" element={<Login />} />
             <Route path="/signup" element={<SignUp />} />
